@@ -1,0 +1,28 @@
+# ════════════════════════════════════════════════════
+#  Copy Trading 配置文件
+# ════════════════════════════════════════════════════
+
+discord:
+  # 你自己账号的 User Token（见下方获取步骤）
+  token: "YOUR_USER_TOKEN_HERE"
+  # 右键频道 → 复制频道ID（需开启开发者模式）
+  channel_ids:
+    - 1234567890123456789
+
+ibkr:
+  host:               "127.0.0.1"
+  port:               7497           # 纸交易=7497 | 实盘=7496
+  client_id:          1
+  account:            ""
+  use_limit:          true
+  limit_slippage_pct: 0.002
+
+risk:
+  paper_mode:              true      # ⚠️ 先true测试，确认无误再改false
+  max_single_trade_pct:    0.30
+  max_positions:           10
+  max_price_deviation_pct: 0.05
+  allowed_traders:
+    - "猫猫王"
+    - "18倍佬"
+  symbol_blacklist: []
